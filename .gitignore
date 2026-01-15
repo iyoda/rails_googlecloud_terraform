@@ -1,0 +1,56 @@
+# Rails
+/log/*
+/tmp/*
+!/log/.keep
+!/tmp/.keep
+/storage/*
+!/storage/.keep
+/tmp/pids/*
+!/tmp/pids/.keep
+
+# Environment and secrets
+.env
+.env.*
+/config/master.key
+/config/credentials/*.key
+
+# Dependencies
+/vendor/bundle
+
+# Database
+/db/*.sqlite3
+/db/*.sqlite3-*
+
+# Assets
+/public/assets
+/public/packs
+/public/packs-test
+/node_modules
+/yarn-error.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Terraform
+terraform/.terraform/
+terraform/.terraform.lock.hcl
+terraform/terraform.tfstate
+terraform/terraform.tfstate.backup
+terraform/terraform.tfvars
+terraform/*.tfplan
+terraform/.terraform.tfstate.lock.info
+
+# Docker
+.docker/
+
+# Byebug
+.byebug_history
